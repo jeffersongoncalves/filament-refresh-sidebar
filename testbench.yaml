@@ -1,0 +1,2 @@
+providers:
+  - JeffersonGoncalves\Filament\RefreshSidebar\RefreshSidebarServiceProvider
